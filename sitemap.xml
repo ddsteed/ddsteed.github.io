@@ -2,16 +2,25 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>/tags/education/</loc>
-    <lastmod>2026-12-01T22:09:00+08:00</lastmod>
+    <loc>/post/ai-%E6%98%AF%E4%BC%99%E4%BC%B4%E8%80%8C%E4%B8%8D%E6%98%AF%E5%B7%A5%E5%85%B7/</loc>
+    <lastmod>2026-12-06T21:06:00+08:00</lastmod>
   </url><url>
     <loc>/post/</loc>
-    <lastmod>2026-12-01T22:09:00+08:00</lastmod>
+    <lastmod>2026-12-06T21:06:00+08:00</lastmod>
+  </url><url>
+    <loc>/tags/technology/</loc>
+    <lastmod>2026-12-06T21:06:00+08:00</lastmod>
   </url><url>
     <loc>/tags/</loc>
-    <lastmod>2026-12-01T22:09:00+08:00</lastmod>
+    <lastmod>2026-12-06T21:06:00+08:00</lastmod>
   </url><url>
     <loc>/categories/</loc>
+    <lastmod>2026-12-06T21:06:00+08:00</lastmod>
+  </url><url>
+    <loc>/categories/%E6%8A%80%E6%9C%AF/</loc>
+    <lastmod>2026-12-06T21:06:00+08:00</lastmod>
+  </url><url>
+    <loc>/tags/education/</loc>
     <lastmod>2026-12-01T22:09:00+08:00</lastmod>
   </url><url>
     <loc>/categories/%E6%95%99%E8%82%B2/</loc>
@@ -351,9 +360,6 @@
     <lastmod>2025-10-12T09:10:00+08:00</lastmod>
   </url><url>
     <loc>/post/%E6%8A%8A-emacs-%E6%89%93%E9%80%A0%E4%B8%BA-python-ide/</loc>
-    <lastmod>2025-10-12T09:10:00+08:00</lastmod>
-  </url><url>
-    <loc>/categories/%E6%8A%80%E6%9C%AF/</loc>
     <lastmod>2025-10-12T09:10:00+08:00</lastmod>
   </url><url>
     <loc>/post/%E4%B8%80%E4%B8%AA%E6%A6%82%E7%8E%87%E4%BA%8B%E4%BB%B6%E7%9A%84%E5%90%AF%E5%8F%91/</loc>
